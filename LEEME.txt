@@ -1,0 +1,52 @@
+QUIERO MÁS! BY LAS PROFES — Sitio Web Estático (HTML5 + CSS3)
+==============================================================
+
+Este paquete contiene el sitio web completo del emprendimiento "Quiero más! By Las Profes", construido únicamente con HTML5 y CSS3 (sin JavaScript), junto con el diagrama de relaciones entre páginas solicitado por el docente.
+
+1. CÓMO ABRIR EL SITIO WEB EN TU COMPUTADORA
+---------------------------------------------
+- Forma rápida: Haz doble clic en el archivo "index.html" para abrirlo en Chrome, Edge o Firefox.
+- Forma con servidor local (opcional): En una terminal dentro de esta carpeta ejecuta:
+    python3 -m http.server 8085
+  y abre http://localhost:8085/index.html
+
+2. ENLACES EN LÍNEA
+-------------------
+- Sitio publicado en Vercel: https://quiero-mas-las-profes.vercel.app/
+- Diagrama en línea: https://quiero-mas-las-profes.vercel.app/diagrama/diagrama-sitio.html
+- Repositorio en GitHub: https://github.com/nadevrix/quiero-mas-las-profes
+
+3. ESTRUCTURA DEL SITIO Y RELACIÓN ENTRE PÁGINAS (6 DOCUMENTOS HTML)
+--------------------------------------------------------------------
+Cada página es un archivo .html independiente conectado mediante etiquetas <a href="...">:
+
+- index.html (Nivel 1 - Inicio)
+  Portada principal, presentación y tarjetas destacadas que enlazan hacia
+  menu.html, fresas.html, frappes.html, nosotros.html y pedidos.html.
+
+- menu.html (Nivel 2 - Menú General)
+  Resumen rápido de precios y tarjetas principales que ramifican hacia
+  fresas.html y frappes.html.
+
+- fresas.html (Nivel 3 - Subpágina de Menú)
+  Detalle de las 5 opciones de "Dulzura en cada bocado" (Bs. 20 a Bs. 35).
+  Conecta con index.html y menu.html (migas de pan), frappes.html y pedidos.html.
+
+- frappes.html (Nivel 3 - Subpágina de Menú)
+  Frappes básicos y especiales, Frappus, Helados (porción doble/triple + 8 sabores)
+  y Otras Bebidas (jugos, café y té). Conecta con menu.html, fresas.html y pedidos.html.
+
+- nosotros.html (Nivel 2 - Nosotros)
+  Historia de Las Profes, tabla semántica de horarios (jueves a domingos, 17:00 a 22:00)
+  y dirección (km 9, doble vía La Guardia, Alameda 23 de diciembre).
+
+- pedidos.html (Nivel 2 - Pedidos y Contacto)
+  Enlaces directos a los 3 números de WhatsApp (68832254, 68901798, 77669682),
+  formulario HTML5 de referencia y preguntas frecuentes con <details>/<summary>.
+
+4. DIAGRAMAS Y ARCHIVOS DE APOYO
+--------------------------------
+- css/estilos.css              -> Hoja de estilos única compartida por todas las páginas.
+- img/                         -> Logotipo real y fotografías optimizadas del menú.
+- diagrama/diagrama-sitio.html -> Diagrama visual interactivo y tabla de relaciones.
+- diagrama/diagrama-sitio.pdf  -> Diagrama listo en PDF (2 páginas) para imprimir o enviar.

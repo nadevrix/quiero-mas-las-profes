@@ -57,8 +57,22 @@
         background-color: #ffffff;
       }
 
+      .banda {
+        padding-block: 1rem;
+      }
+
       .diagrama-lienzo {
         box-shadow: none;
+      }
+
+      .tabla-seccion {
+        break-before: page;
+      }
+
+      .tabla-datos th,
+      .tabla-datos td {
+        padding: 0.55rem 0.75rem;
+        font-size: 0.9rem;
       }
     }
   </style>
@@ -173,7 +187,7 @@
         </div>
       </section>
 
-      <section class="espacio-superior">
+      <section class="espacio-superior tabla-seccion">
         <div class="tabla-envoltura">
           <table class="tabla-datos">
             <caption>Relación detallada entre documentos HTML</caption>
