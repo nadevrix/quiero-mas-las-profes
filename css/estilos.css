@@ -1,0 +1,1039 @@
+/* ==========================================================================
+   QUIERO MÁS! BY LAS PROFES — Hoja de estilos principal (HTML5 + CSS3 puro)
+   Paleta inspirada en el menú de la marca + estética editorial pastel.
+   ========================================================================== */
+
+@layer reset, base, layout, components, utilities;
+
+/* --------------------------------------------------------------------------
+   1. VARIABLES DE DISEÑO (Colores, tipografía y espaciado)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Paleta de marca (extraída del menú de Quiero más! By Las Profes) */
+  --color-crema: #fffdfb;
+  --color-rosa-claro: #fceae6;
+  --color-rosa-pastel: #fad4cc;
+  --color-rosa-suave: #f5bcb2;
+  --color-menta-suave: #edf5f0;
+
+  /* Colores principales con alto contraste (WCAG AA/AAA) */
+  --color-vino: #8b181d;
+  --color-fresa: #b3262a;
+  --color-vino-oscuro: #681014;
+  --color-hoja: #2e6039;
+
+  /* Textos y bordes */
+  --texto-principal: #2d1418;
+  --texto-suave: #5e3d42;
+  --texto-sobre-oscuro: #fffdfb;
+  --borde-suave: #e8cfcb;
+  --borde-control: #8b6a6e;
+
+  /* Tipografías */
+  --fuente-titulos: "Playfair Display", Georgia, "Times New Roman", serif;
+  --fuente-marca: "Dancing Script", "Brush Script MT", cursive;
+  --fuente-cuerpo: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Sombras y radios */
+  --sombra-suave: 0 10px 28px rgb(92 22 26 / 0.08);
+  --sombra-tarjeta: 0 14px 36px rgb(92 22 26 / 0.11);
+  --radio-suave: 0.875rem;
+  --radio-grande: 1.5rem;
+  --radio-pildora: 9999px;
+
+  /* Anchos de contenedor */
+  --ancho-maximo: 72rem;
+  --ancho-lectura: 62ch;
+}
+
+/* --------------------------------------------------------------------------
+   2. RESET MODERNO POR CAPAS (sin selector universal *)
+   -------------------------------------------------------------------------- */
+@layer reset {
+  html {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+
+  body,
+  header,
+  nav,
+  main,
+  section,
+  article,
+  aside,
+  footer,
+  figure,
+  figcaption,
+  div,
+  form,
+  fieldset,
+  legend,
+  ul,
+  ol,
+  li,
+  table,
+  thead,
+  tbody,
+  tr,
+  th,
+  td,
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  img {
+    box-sizing: inherit;
+  }
+
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  figure,
+  blockquote {
+    margin: 0;
+  }
+
+  ul,
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  img,
+  svg {
+    display: block;
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. ESTILOS BASE Y TIPOGRAFÍA FLUIDA
+   -------------------------------------------------------------------------- */
+@layer base {
+  body {
+    font-family: var(--fuente-cuerpo);
+    font-size: 1rem;
+    line-height: 1.65;
+    color: var(--texto-principal);
+    background-color: var(--color-crema);
+    min-block-size: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  main {
+    flex: 1 0 auto;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--texto-principal);
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 1.4rem + 2.4vw, 3.35rem);
+    letter-spacing: -0.015em;
+  }
+
+  h2 {
+    font-size: clamp(1.65rem, 1.25rem + 1.5vw, 2.45rem);
+  }
+
+  h3 {
+    font-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+  }
+
+  p {
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+  }
+
+  a {
+    color: var(--color-vino);
+    text-underline-offset: 0.22em;
+  }
+
+  a:hover {
+    color: var(--color-fresa);
+  }
+
+  /* Indicador visible de foco para navegación por teclado */
+  :where(a, button, summary, input, select, textarea):focus-visible {
+    outline: 3px solid var(--color-vino);
+    outline-offset: 3px;
+    border-radius: 0.25rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. LAYOUT PRINCIPAL Y BANDAS EDITORIALES
+   -------------------------------------------------------------------------- */
+@layer layout {
+  .contenedor {
+    inline-size: min(100% - 2rem, var(--ancho-maximo));
+    margin-inline: auto;
+  }
+
+  .banda {
+    padding-block: clamp(3rem, 2.2rem + 3vw, 5rem);
+  }
+
+  .banda--crema {
+    background-color: var(--color-crema);
+  }
+
+  .banda--rosa {
+    background-color: var(--color-rosa-claro);
+  }
+
+  .banda--pastel {
+    background-color: var(--color-rosa-pastel);
+  }
+
+  .banda--menta {
+    background-color: var(--color-menta-suave);
+  }
+
+  .cabecera-seccion {
+    text-align: center;
+    max-inline-size: 44rem;
+    margin-inline: auto;
+    margin-block-end: 2.5rem;
+  }
+
+  .cabecera-seccion p {
+    margin-block-start: 0.75rem;
+    color: var(--texto-suave);
+  }
+
+  .etiqueta-seccion {
+    display: inline-block;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-vino);
+    margin-block-end: 0.5rem;
+  }
+
+  /* Dos columnas editoriales (estilo Rosemary Cakes / Bagery) */
+  .columnas-texto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 1.5rem 2.5rem;
+    margin-block-end: 2.5rem;
+    color: var(--texto-suave);
+  }
+
+  /* División 50/50 con foto e historia */
+  .bloque-dividido {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+    align-items: center;
+  }
+
+  /* Rejillas de tarjetas responsivas */
+  .rejilla-4 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1.5rem;
+  }
+
+  .rejilla-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr));
+    gap: 1.5rem;
+  }
+
+  .rejilla-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: 2rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. CABECERA, MARCA Y NAVEGACIÓN (100% HTML + CSS sin JavaScript)
+   -------------------------------------------------------------------------- */
+@layer components {
+  .enlace-saltar {
+    position: fixed;
+    inset-block-start: 0.75rem;
+    inset-inline-start: 0.75rem;
+    z-index: 100;
+    background-color: var(--color-vino);
+    color: var(--texto-sobre-oscuro);
+    padding: 0.65rem 1.1rem;
+    border-radius: var(--radio-suave);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .cabecera-sitio {
+    background-color: var(--color-crema);
+    border-block-end: 1px solid var(--borde-suave);
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 20;
+  }
+
+  .cabecera-sitio__fila {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    padding-block: 0.85rem;
+  }
+
+  .marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: var(--texto-principal);
+  }
+
+  .marca__logo {
+    inline-size: 3.1rem;
+    block-size: 3.1rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--color-rosa-pastel);
+    flex-shrink: 0;
+  }
+
+  .marca__texto {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+  }
+
+  .marca__nombre {
+    font-family: var(--fuente-marca);
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--color-vino);
+  }
+
+  .marca__sub {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--texto-suave);
+  }
+
+  .nav-principal__lista {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.35rem;
+  }
+
+  .nav-principal__enlace {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+    padding-inline: 0.72rem;
+    border-radius: var(--radio-pildora);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--texto-principal);
+    border: 1.5px solid transparent;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  }
+
+  @media (min-width: 40rem) {
+    .nav-principal__lista {
+      gap: 0.35rem 0.65rem;
+    }
+
+    .nav-principal__enlace {
+      padding-inline: 0.95rem;
+      font-size: 0.9375rem;
+    }
+  }
+
+  .nav-principal__enlace:hover {
+    background-color: var(--color-rosa-claro);
+    color: var(--color-vino);
+  }
+
+  /* Indicador de página activa usando aria-current (no solo color) */
+  .nav-principal__enlace[aria-current="page"] {
+    background-color: var(--color-vino);
+    color: var(--texto-sobre-oscuro);
+    border-color: var(--color-vino);
+  }
+
+  /* Migas de pan (Breadcrumbs) y sub-navegación entre páginas HTML */
+  .cabecera-pagina {
+    background-color: var(--color-rosa-claro);
+    padding-block: clamp(2.25rem, 1.8rem + 2vw, 3.5rem);
+    border-block-end: 1px solid var(--borde-suave);
+  }
+
+  .migas-pan {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.875rem;
+    color: var(--texto-suave);
+    margin-block-end: 0.85rem;
+  }
+
+  .migas-pan a {
+    font-weight: 600;
+  }
+
+  .cabecera-pagina__intro {
+    max-inline-size: var(--ancho-lectura);
+    margin-block-start: 0.75rem;
+    color: var(--texto-suave);
+  }
+
+  .subnav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-block-start: 1.5rem;
+  }
+
+  .subnav-menu__enlace {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.5rem;
+    padding-inline: 1rem;
+    border-radius: var(--radio-pildora);
+    border: 1.5px solid var(--color-vino);
+    background-color: var(--color-crema);
+    color: var(--color-vino);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .subnav-menu__enlace:hover,
+  .subnav-menu__enlace[aria-current="page"] {
+    background-color: var(--color-vino);
+    color: var(--texto-sobre-oscuro);
+  }
+
+  /* ------------------------------------------------------------------------
+     HERO (Inspirado en Rosemary Cakes + Bagery)
+     ------------------------------------------------------------------------ */
+  .hero {
+    background-color: var(--color-rosa-claro);
+    background-image:
+      radial-gradient(circle at 82% 45%, rgb(250 212 204 / 0.85) 0%, transparent 48%),
+      radial-gradient(circle at 12% 88%, rgb(237 245 240 / 0.85) 0%, transparent 40%);
+    padding-block: clamp(2.5rem, 2rem + 3.5vw, 4.5rem);
+    border-block-end: 1px solid var(--borde-suave);
+  }
+
+  .hero__rejilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+    align-items: center;
+  }
+
+  .hero__firma {
+    font-family: var(--fuente-marca);
+    font-size: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
+    color: var(--color-vino);
+    margin-block-end: 0.35rem;
+  }
+
+  .hero__texto {
+    margin-block: 1rem 1.75rem;
+    max-inline-size: 48ch;
+    color: var(--texto-suave);
+    font-size: 1.0625rem;
+  }
+
+  .hero__acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+  }
+
+  .hero__marco {
+    position: relative;
+    padding: 0.85rem;
+    background-color: var(--color-crema);
+    border-radius: var(--radio-grande);
+    border: 1px solid var(--borde-suave);
+    box-shadow: var(--sombra-tarjeta);
+  }
+
+  .hero__imagen {
+    inline-size: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: calc(var(--radio-grande) - 0.5rem);
+  }
+
+  .hero__insignia {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-block-start: 0.85rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: var(--radio-pildora);
+    background-color: var(--color-rosa-claro);
+    color: var(--color-vino);
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  /* ------------------------------------------------------------------------
+     BOTONES
+     ------------------------------------------------------------------------ */
+  .boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-block-size: 2.85rem;
+    padding: 0.65rem 1.45rem;
+    border-radius: var(--radio-pildora);
+    border: 2px solid transparent;
+    font-weight: 700;
+    font-size: 0.9375rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.18s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .boton:hover {
+    transform: translateY(-2px);
+  }
+
+  .boton--primario {
+    background-color: var(--color-vino);
+    border-color: var(--color-vino);
+    color: var(--texto-sobre-oscuro);
+  }
+
+  .boton--primario:hover {
+    background-color: var(--color-vino-oscuro);
+    border-color: var(--color-vino-oscuro);
+    color: var(--texto-sobre-oscuro);
+  }
+
+  .boton--secundario {
+    background-color: var(--color-crema);
+    border-color: var(--color-vino);
+    color: var(--color-vino);
+  }
+
+  .boton--secundario:hover {
+    background-color: var(--color-rosa-pastel);
+    color: var(--texto-principal);
+  }
+
+  .boton--pastel {
+    background-color: var(--color-rosa-pastel);
+    border-color: var(--color-rosa-suave);
+    color: var(--texto-principal);
+  }
+
+  .boton--pastel:hover {
+    background-color: var(--color-rosa-suave);
+    color: var(--texto-principal);
+  }
+
+  /* ------------------------------------------------------------------------
+     PILARES / ICONOS (Inspirado en Bagery "Traditional & Modern Service")
+     ------------------------------------------------------------------------ */
+  .pilar {
+    text-align: center;
+    padding: 1.5rem 1.15rem;
+    background-color: var(--color-crema);
+    border: 1px solid var(--borde-suave);
+    border-radius: var(--radio-suave);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+  }
+
+  .pilar:hover {
+    box-shadow: var(--sombra-suave);
+    transform: translateY(-3px);
+  }
+
+  .pilar__icono {
+    inline-size: 3.75rem;
+    block-size: 3.75rem;
+    margin-inline: auto;
+    margin-block-end: 1rem;
+    border-radius: 50%;
+    background-color: var(--color-rosa-claro);
+    color: var(--color-vino);
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--borde-suave);
+  }
+
+  .pilar__icono--menta {
+    background-color: var(--color-menta-suave);
+    color: var(--color-hoja);
+  }
+
+  .pilar p {
+    margin-block-start: 0.45rem;
+    font-size: 0.9375rem;
+    color: var(--texto-suave);
+  }
+
+  /* ------------------------------------------------------------------------
+     TARJETAS DE PRODUCTO Y MENÚ (con fallback de subgrid)
+     ------------------------------------------------------------------------ */
+  .tarjeta {
+    background-color: var(--color-crema);
+    border: 1px solid var(--borde-suave);
+    border-radius: var(--radio-suave);
+    padding: 1.25rem;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 0.85rem;
+    box-shadow: 0 4px 16px rgb(92 22 26 / 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-tarjeta);
+    border-color: var(--color-rosa-suave);
+  }
+
+  .tarjeta:has(> img) {
+    grid-template-rows: auto auto 1fr auto;
+  }
+
+  .tarjeta > img {
+    inline-size: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: calc(var(--radio-suave) - 0.25rem);
+  }
+
+  .tarjeta__precio {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 1.0625rem;
+    color: var(--color-vino);
+  }
+
+  .tarjeta__detalle {
+    color: var(--texto-suave);
+    font-size: 0.9375rem;
+  }
+
+  .tarjeta__pie {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-block-start: 0.75rem;
+    border-block-start: 1px dashed var(--borde-suave);
+  }
+
+  /* Tarjeta grande de Carta / Menú (estilo Bagery Special Menu) */
+  .carta-menu {
+    background-color: var(--color-crema);
+    border: 1px solid var(--borde-suave);
+    border-radius: var(--radio-grande);
+    padding: clamp(1.35rem, 1.1rem + 1.2vw, 2.25rem);
+    box-shadow: var(--sombra-suave);
+  }
+
+  .carta-menu__encabezado {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    padding-block-end: 0.9rem;
+    margin-block-end: 1.15rem;
+    border-block-end: 2px solid var(--color-rosa-pastel);
+  }
+
+  .carta-menu__sub {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-fresa);
+  }
+
+  .lista-precios__fila {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding-block: 0.85rem;
+  }
+
+  .lista-precios__fila:not(:last-child) {
+    border-block-end: 1px dashed var(--borde-suave);
+  }
+
+  .lista-precios__nombre {
+    font-weight: 700;
+    color: var(--texto-principal);
+    display: block;
+  }
+
+  .lista-precios__ingredientes {
+    font-size: 0.875rem;
+    color: var(--texto-suave);
+    display: block;
+    margin-block-start: 0.2rem;
+  }
+
+  .lista-precios__monto {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--color-vino);
+    white-space: nowrap;
+  }
+
+  /* Etiquetas de sabores de helado */
+  .sabores-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block-start: 1rem;
+  }
+
+  .sabor-pildora {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.85rem;
+    border-radius: var(--radio-pildora);
+    background-color: var(--color-rosa-claro);
+    border: 1px solid var(--borde-suave);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--texto-principal);
+  }
+
+  /* ------------------------------------------------------------------------
+     FOTOS CON MARCO Y FIGCAPTION
+     ------------------------------------------------------------------------ */
+  .foto-marco {
+    background-color: var(--color-crema);
+    padding: 0.75rem;
+    border-radius: var(--radio-grande);
+    border: 1px solid var(--borde-suave);
+    box-shadow: var(--sombra-suave);
+  }
+
+  .foto-marco img {
+    inline-size: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: calc(var(--radio-grande) - 0.4rem);
+  }
+
+  .foto-marco figcaption {
+    margin-block-start: 0.65rem;
+    font-size: 0.875rem;
+    color: var(--texto-suave);
+    text-align: center;
+  }
+
+  /* ------------------------------------------------------------------------
+     TABLA SEMÁNTICA DE HORARIOS Y DATOS
+     ------------------------------------------------------------------------ */
+  .tabla-envoltura {
+    overflow-x: auto;
+    border: 1px solid var(--borde-suave);
+    border-radius: var(--radio-suave);
+    background-color: var(--color-crema);
+  }
+
+  .tabla-datos {
+    inline-size: 100%;
+    border-collapse: collapse;
+    text-align: start;
+  }
+
+  .tabla-datos caption {
+    padding: 0.9rem 1.1rem;
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    font-size: 1.15rem;
+    text-align: start;
+    background-color: var(--color-rosa-claro);
+    border-block-end: 1px solid var(--borde-suave);
+  }
+
+  .tabla-datos th,
+  .tabla-datos td {
+    padding: 0.85rem 1.1rem;
+    border-block-end: 1px solid var(--borde-suave);
+  }
+
+  .tabla-datos th {
+    font-weight: 700;
+    color: var(--color-vino);
+  }
+
+  /* ------------------------------------------------------------------------
+     FORMULARIO SEMÁNTICO DE PEDIDOS (100% HTML5 + CSS3)
+     ------------------------------------------------------------------------ */
+  .formulario-tarjeta {
+    background-color: var(--color-crema);
+    border: 1px solid var(--borde-suave);
+    border-radius: var(--radio-grande);
+    padding: clamp(1.35rem, 1.1rem + 1.2vw, 2.25rem);
+    box-shadow: var(--sombra-suave);
+  }
+
+  .formulario-tarjeta fieldset {
+    border: 1px solid var(--borde-suave);
+    border-radius: var(--radio-suave);
+    padding: 1.25rem;
+    margin-block: 1.25rem;
+  }
+
+  .formulario-tarjeta legend {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+    padding-inline: 0.5rem;
+    color: var(--color-vino);
+  }
+
+  .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-block-end: 1.1rem;
+  }
+
+  .campo label {
+    font-weight: 600;
+    font-size: 0.9375rem;
+  }
+
+  .campo input,
+  .campo select,
+  .campo textarea {
+    inline-size: 100%;
+    min-block-size: 3rem;
+    padding: 0.65rem 0.85rem;
+    border-radius: 0.6rem;
+    border: 1.5px solid var(--borde-control);
+    background-color: #ffffff;
+    font-size: max(1rem, 1em);
+  }
+
+  .campo textarea {
+    min-block-size: 6.5rem;
+    resize: vertical;
+  }
+
+  .campo input:user-invalid,
+  .campo select:user-invalid,
+  .campo textarea:user-invalid {
+    border-color: var(--color-fresa);
+  }
+
+  .campo-ayuda {
+    font-size: 0.85rem;
+    color: var(--texto-suave);
+  }
+
+  .nota-informativa {
+    padding: 1rem 1.15rem;
+    border-radius: var(--radio-suave);
+    background-color: var(--color-menta-suave);
+    border-inline-start: 4px solid var(--color-hoja);
+    font-size: 0.9375rem;
+    margin-block-start: 1.25rem;
+  }
+
+  /* ------------------------------------------------------------------------
+     PREGUNTAS FRECUENTES NATIVAS (<details> y <summary>)
+     ------------------------------------------------------------------------ */
+  .acordeon {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .acordeon details {
+    background-color: var(--color-crema);
+    border: 1px solid var(--borde-suave);
+    border-radius: var(--radio-suave);
+    padding: 0.9rem 1.15rem;
+  }
+
+  .acordeon summary {
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--color-vino);
+    min-block-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .acordeon summary::after {
+    content: "+";
+    font-size: 1.25rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .acordeon details[open] summary::after {
+    content: "−";
+  }
+
+  .acordeon details p {
+    margin-block-start: 0.75rem;
+    color: var(--texto-suave);
+  }
+
+  /* ------------------------------------------------------------------------
+     PIE DE PÁGINA
+     ------------------------------------------------------------------------ */
+  .pie-sitio {
+    background-color: var(--texto-principal);
+    color: var(--texto-sobre-oscuro);
+    padding-block: 3rem 1.75rem;
+  }
+
+  .pie-sitio__rejilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 2rem;
+    padding-block-end: 2rem;
+    border-block-end: 1px solid rgb(255 253 251 / 0.16);
+  }
+
+  .pie-sitio h2,
+  .pie-sitio h3 {
+    color: var(--color-rosa-pastel);
+    font-size: 1.15rem;
+    margin-block-end: 0.75rem;
+  }
+
+  .pie-sitio p,
+  .pie-sitio li {
+    color: rgb(255 253 251 / 0.86);
+    font-size: 0.9375rem;
+  }
+
+  .pie-sitio a {
+    color: var(--color-rosa-pastel);
+    text-decoration: none;
+  }
+
+  .pie-sitio a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  .pie-sitio__lista {
+    display: grid;
+    gap: 0.45rem;
+  }
+
+  .pie-sitio__base {
+    padding-block-start: 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    color: rgb(255 253 251 / 0.75);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. UTILIDADES Y ACCESIBILIDAD AVANZADA
+   -------------------------------------------------------------------------- */
+@layer utilities {
+  .visualmente-oculto:where(:not(:focus-within, :active)) {
+    position: absolute;
+    clip-path: inset(50%);
+    overflow: hidden;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    white-space: nowrap;
+  }
+
+  .texto-centrado {
+    text-align: center;
+  }
+
+  .espacio-superior {
+    margin-block-start: 1.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    .boton,
+    .pilar,
+    .tarjeta,
+    .nav-principal__enlace,
+    .subnav-menu__enlace {
+      transition: none;
+      transform: none;
+    }
+  }
+
+  @media (forced-colors: active) {
+    .nav-principal__enlace[aria-current="page"],
+    .subnav-menu__enlace[aria-current="page"],
+    .boton--primario {
+      border: 2px solid ButtonText;
+      forced-color-adjust: auto;
+    }
+
+    .tarjeta,
+    .carta-menu,
+    .pilar,
+    .formulario-tarjeta {
+      border: 1px solid CanvasText;
+    }
+  }
+}

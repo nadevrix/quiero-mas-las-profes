@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú Completo | Quiero más! By Las Profes</title>
+  <meta name="description" content="Explora el menú completo de Quiero más! By Las Profes: fresas con crema, copas con helado, frappes, frappus, helados artesanales y bebidas.">
+  <link rel="icon" type="image/png" href="img/logo-quiero-mas.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="enlace-saltar visualmente-oculto">Saltar al contenido principal</a>
+
+  <header class="cabecera-sitio">
+    <div class="contenedor cabecera-sitio__fila">
+      <a class="marca" href="index.html">
+        <img class="marca__logo" src="img/logo-quiero-mas.png" alt="Logo Quiero más! By Las Profes" width="219" height="218">
+        <span class="marca__texto">
+          <span class="marca__nombre">Quiero más!</span>
+          <span class="marca__sub">By Las Profes</span>
+        </span>
+      </a>
+
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul class="nav-principal__lista">
+          <li><a class="nav-principal__enlace" href="index.html">Inicio</a></li>
+          <li><a class="nav-principal__enlace" href="menu.html" aria-current="page">Menú</a></li>
+          <li><a class="nav-principal__enlace" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav-principal__enlace" href="pedidos.html">Pedidos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" tabindex="-1">
+    <section class="cabecera-pagina">
+      <div class="contenedor">
+        <nav class="migas-pan" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Menú Completo</span>
+        </nav>
+        <span class="etiqueta-seccion">Dulzura en cada bocado</span>
+        <h1>Nuestro Menú</h1>
+        <p class="cabecera-pagina__intro">
+          Desde nuestras tradicionales copas de fresas con crema hasta frappes frutales, frappus de café y helados por porción. Elige una categoría para ver el detalle completo.
+        </p>
+
+        <nav class="subnav-menu" aria-label="Categorías del menú">
+          <a class="subnav-menu__enlace" href="menu.html" aria-current="page">Menú General</a>
+          <a class="subnav-menu__enlace" href="fresas.html">Fresas con Crema</a>
+          <a class="subnav-menu__enlace" href="frappes.html">Frappes, Helados y Bebidas</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="banda banda--crema" aria-labelledby="titulo-categorias">
+      <div class="contenedor">
+        <div class="cabecera-seccion">
+          <span class="etiqueta-seccion">Explora por página</span>
+          <h2 id="titulo-categorias">Elige tu antojo favorito</h2>
+          <p>Cada sección cuenta con su propia página detallada con ingredientes, porciones y precios en bolivianos.</p>
+        </div>
+
+        <div class="rejilla-2">
+          <article class="tarjeta">
+            <img src="img/hero-fresas.jpg" alt="Copa de fresas con crema, bola de helado de fresa, galletas Oreo y chispas" width="1376" height="768" loading="lazy">
+            <header>
+              <span class="etiqueta-seccion">Especialidad de la casa</span>
+              <h3>Fresas con Crema &amp; Quiero Más</h3>
+            </header>
+            <p class="tarjeta__detalle">
+              Fresas seleccionadas con nuestra crema especial, toppings a elección y versiones acompañadas de 1, 2 o 3 porciones de helado.
+            </p>
+            <footer class="tarjeta__pie">
+              <span class="tarjeta__precio">Desde Bs. 20</span>
+              <a class="boton boton--primario" href="fresas.html">Ver Fresas</a>
+            </footer>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/frappes-galeria.jpg" alt="Tres frappes artesanales de fresa, Oreo con chocolate y caramelo" width="1264" height="848" loading="lazy">
+            <header>
+              <span class="etiqueta-seccion">Bebidas y heladería</span>
+              <h3>Frappes, Frappus &amp; Helados</h3>
+            </header>
+            <p class="tarjeta__detalle">
+              Frappes básicos y especiales, frappus de café, helados con sabores tropicales como chirimoya y copoazú, jugos y cafetería.
+            </p>
+            <footer class="tarjeta__pie">
+              <span class="tarjeta__precio">Desde Bs. 5</span>
+              <a class="boton boton--primario" href="frappes.html">Ver Frappes y Helados</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="banda banda--rosa" aria-labelledby="titulo-carta-resumen">
+      <div class="contenedor">
+        <div class="cabecera-seccion">
+          <span class="etiqueta-seccion">Lista rápida de precios</span>
+          <h2 id="titulo-carta-resumen">Carta Completa en un Vistazo</h2>
+          <p>Precios vigentes para consumo en local o envío a domicilio en La Guardia.</p>
+        </div>
+
+        <div class="rejilla-2">
+          <article class="carta-menu">
+            <div class="carta-menu__encabezado">
+              <h3>Dulzura en cada bocado</h3>
+              <a class="carta-menu__sub" href="fresas.html">Ir al detalle &rarr;</a>
+            </div>
+            <ul class="lista-precios">
+              <li class="lista-precios__fila">
+                <div>
+                  <span class="lista-precios__nombre">Quiero más tradicional</span>
+                  <span class="lista-precios__ingredientes">Fresas frescas con nuestra crema tradicional</span>
+                </div>
+                <span class="lista-precios__monto">Bs. 20</span>
+              </li>
+              <li class="lista-precios__fila">
+                <div>
+                  <span class="lista-precios__nombre">Fresas con crema + 2 Toppings</span>
+                  <span class="lista-precios__ingredientes">Elige tus dos toppings favoritos</span>
+                </div>
+                <span class="lista-precios__monto">Bs. 25</span>
+              </li>
+              <li class="lista-precios__fila">
+                <div>
+                  <span class="lista-precios__nombre">Quiero + helado (1 porción)</span>
+                  <span class="lista-precios__ingredientes">Fresas con crema y 1 porción de helado</span>
+                </div>
+                <span class="lista-precios__monto">Bs. 25</span>
+              </li>
+              <li class="lista-precios__fila">
+                <div>
+                  <span class="lista-precios__nombre">Quiero + helado (2 porciones)</span>
+                  <span class="lista-precios__ingredientes">Fresas con crema y 2 porciones de helado</span>
+                </div>
+                <span class="lista-precios__monto">Bs. 30</span>
+              </li>
+              <li class="lista-precios__fila">
+                <div>
+                  <span class="lista-precios__nombre">Quiero + helado (3 porciones)</span>
+                  <span class="lista-precios__ingredientes">Copa completa con 3 porciones de helado</span>
+                </div>
+                <span class="lista-precios__monto">Bs. 35</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="carta-menu">
+            <div class="carta-menu__encabezado">
+              <h3>Frappes, Frappus &amp; Helados</h3>
+              <a class="carta-menu__sub" href="frappes.html">Ir al detalle &rarr;</a>
+            </div>
+            <ul class="lista-precios">
+              <li class="lista-precios__fila">
+                <div>
+                  <span class="lista-precios__nombre">Frappes Básicos</span>
+                  <span class="lista-precios__ingredientes">Fresa, durazno o piña</span>
+                </div>
+                <span class="lista-precios__monto">Bs. 15</span>
+              </li>
+              <li class="lista-precios__fila">
+                <div>
+                  <span class="lista-precios__nombre">Frappes Especiales</span>
+                  <span class="lista-precios__ingredientes">Té frío / Dulce rosa (Bs. 15) · Limonada brasileña / Detox (Bs. 20)</span>
+                </div>
+                <span class="lista-precios__monto">Bs. 15–20</span>
+              </li>
+              <li class="lista-precios__fila">
+                <div>
+                  <span class="lista-precios__nombre">Frappus de Café y Dulces</span>
+                  <span class="lista-precios__ingredientes">Clásico, Caramelo (Bs. 22) · Mocca, Oreo, Chocolate (Bs. 25)</span>
+                </div>
+                <span class="lista-precios__monto">Bs. 22–25</span>
+              </li>
+              <li class="lista-precios__fila">
+                <div>
+                  <span class="lista-precios__nombre">Helados Artesanales</span>
+                  <span class="lista-precios__ingredientes">Porción doble (Bs. 12) · Porción triple (Bs. 18)</span>
+                </div>
+                <span class="lista-precios__monto">Bs. 12–18</span>
+              </li>
+              <li class="lista-precios__fila">
+                <div>
+                  <span class="lista-precios__nombre">Jugos, Café y Té</span>
+                  <span class="lista-precios__ingredientes">Jugos (Bs. 5) · Té clásico (Bs. 6) · Americano (Bs. 8) · Capuccino (Bs. 15)</span>
+                </div>
+                <span class="lista-precios__monto">Bs. 5–15</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="texto-centrado espacio-superior">
+          <a class="boton boton--primario" href="pedidos.html">Hacer mi pedido a domicilio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-sitio">
+    <div class="contenedor">
+      <div class="pie-sitio__rejilla">
+        <section>
+          <h2>Quiero más! By Las Profes</h2>
+          <p>Dulzura en cada bocado. Fresas con crema, helados artesanales, frappes y bebidas preparadas al instante.</p>
+        </section>
+        <section>
+          <h3>Páginas del Sitio</h3>
+          <ul class="pie-sitio__lista">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú Completo</a></li>
+            <li><a href="fresas.html">Fresas con Crema</a></li>
+            <li><a href="frappes.html">Frappes, Helados y Bebidas</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="pedidos.html">Pedidos y Contacto</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Horario y Dirección</h3>
+          <p>Jueves a Domingos<br>17:00 a 10:00 pm</p>
+          <p class="espacio-superior">km 9, doble vía La Guardia, Alameda 23 de diciembre.</p>
+        </section>
+        <section>
+          <h3>Pedidos por WhatsApp</h3>
+          <ul class="pie-sitio__lista">
+            <li><a href="https://wa.me/59168832254">68832254</a></li>
+            <li><a href="https://wa.me/59168901798">68901798</a></li>
+            <li><a href="https://wa.me/59177669682">77669682</a></li>
+          </ul>
+        </section>
+      </div>
+      <div class="pie-sitio__base">
+        <span>&copy; 2026 Quiero más! By Las Profes.</span>
+        <span>Diseño web estático en HTML5 y CSS3.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

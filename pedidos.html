@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedidos y Contacto | Quiero más! By Las Profes</title>
+  <meta name="description" content="Realiza tu pedido a domicilio por WhatsApp en Quiero más! By Las Profes. Horarios de atención de jueves a domingo en La Guardia.">
+  <link rel="icon" type="image/png" href="img/logo-quiero-mas.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="enlace-saltar visualmente-oculto">Saltar al contenido principal</a>
+
+  <header class="cabecera-sitio">
+    <div class="contenedor cabecera-sitio__fila">
+      <a class="marca" href="index.html">
+        <img class="marca__logo" src="img/logo-quiero-mas.png" alt="Logo Quiero más! By Las Profes" width="219" height="218">
+        <span class="marca__texto">
+          <span class="marca__nombre">Quiero más!</span>
+          <span class="marca__sub">By Las Profes</span>
+        </span>
+      </a>
+
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul class="nav-principal__lista">
+          <li><a class="nav-principal__enlace" href="index.html">Inicio</a></li>
+          <li><a class="nav-principal__enlace" href="menu.html">Menú</a></li>
+          <li><a class="nav-principal__enlace" href="nosotros.html">Nosotros</a></li>
+          <li><a class="nav-principal__enlace" href="pedidos.html" aria-current="page">Pedidos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" tabindex="-1">
+    <section class="cabecera-pagina">
+      <div class="contenedor">
+        <nav class="migas-pan" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Pedidos y Contacto</span>
+        </nav>
+        <span class="etiqueta-seccion">También tenemos a domicilio</span>
+        <h1>Pedidos y Contacto</h1>
+        <p class="cabecera-pagina__intro">
+          Atendemos de jueves a domingos de 17:00 a 10:00 pm en km 9, doble vía La Guardia, Alameda 23 de diciembre. Escríbenos directo por WhatsApp para coordinar tu entrega.
+        </p>
+      </div>
+    </section>
+
+    <section class="banda banda--crema" aria-labelledby="titulo-whatsapp">
+      <div class="contenedor">
+        <div class="rejilla-3">
+          <article class="tarjeta">
+            <header>
+              <span class="etiqueta-seccion">Línea 1</span>
+              <h2 id="titulo-whatsapp">WhatsApp 68832254</h2>
+            </header>
+            <p class="tarjeta__detalle">Atención directa para pedidos de fresas con crema, frappes y consultas de envío a domicilio.</p>
+            <footer class="tarjeta__pie">
+              <span class="tarjeta__precio">17:00 – 22:00</span>
+              <a class="boton boton--primario" href="https://wa.me/59168832254">Escribir ahora <span class="visualmente-oculto">al WhatsApp 68832254</span></a>
+            </footer>
+          </article>
+
+          <article class="tarjeta">
+            <header>
+              <span class="etiqueta-seccion">Línea 2</span>
+              <h2>WhatsApp 68901798</h2>
+            </header>
+            <p class="tarjeta__detalle">Disponible para confirmar sabores de helado del día, toppings y pedidos para llevar.</p>
+            <footer class="tarjeta__pie">
+              <span class="tarjeta__precio">Jue – Dom</span>
+              <a class="boton boton--primario" href="https://wa.me/59168901798">Escribir ahora <span class="visualmente-oculto">al WhatsApp 68901798</span></a>
+            </footer>
+          </article>
+
+          <article class="tarjeta">
+            <header>
+              <span class="etiqueta-seccion">Línea 3</span>
+              <h2>WhatsApp 77669682</h2>
+            </header>
+            <p class="tarjeta__detalle">Línea habilitada para envíos a domicilio en la zona de La Guardia y Alameda 23 de diciembre.</p>
+            <footer class="tarjeta__pie">
+              <span class="tarjeta__precio">Delivery</span>
+              <a class="boton boton--primario" href="https://wa.me/59177669682">Escribir ahora <span class="visualmente-oculto">al WhatsApp 77669682</span></a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="banda banda--rosa" aria-labelledby="titulo-formulario">
+      <div class="contenedor">
+        <div class="rejilla-2">
+          <div class="formulario-tarjeta">
+            <h2 id="titulo-formulario">Arma tu Solicitud de Pedido</h2>
+            <p class="campo-ayuda">Elige tu combinación favorita de referencia antes de escribirnos por WhatsApp.</p>
+
+            <form action="pedidos.html#formulario-confirmacion" method="get" aria-labelledby="titulo-formulario">
+              <fieldset>
+                <legend>Tu preferencia de pedido</legend>
+                <div class="campo">
+                  <label for="producto-principal">Producto principal</label>
+                  <select id="producto-principal" name="producto">
+                    <option value="quiero-tradicional">Quiero más tradicional (Bs. 20)</option>
+                    <option value="fresas-2-toppings">Fresas con crema + 2 Toppings (Bs. 25)</option>
+                    <option value="quiero-helado-1">Quiero + helado 1 porción (Bs. 25)</option>
+                    <option value="quiero-helado-2">Quiero + helado 2 porciones (Bs. 30)</option>
+                    <option value="quiero-helado-3">Quiero + helado 3 porciones (Bs. 35)</option>
+                    <option value="frappes-basicos">Frappe Básico: fresa, durazno o piña (Bs. 15)</option>
+                    <option value="frappes-especiales">Frappe Especial (Bs. 15–20)</option>
+                    <option value="frappus">Frappus: Clásico, Mocca, Caramelo, Oreo o Chocolate (Bs. 22–25)</option>
+                    <option value="helado">Helado porción doble o triple (Bs. 12–18)</option>
+                  </select>
+                </div>
+
+                <div class="campo">
+                  <label for="sabor-helado">Sabor de helado preferido (si aplica)</label>
+                  <select id="sabor-helado" name="sabor">
+                    <option value="sin-helado">Sin helado / No aplica</option>
+                    <option value="fresa">Fresa</option>
+                    <option value="oreo">Oreo</option>
+                    <option value="snicker">Snicker</option>
+                    <option value="maracuya">Maracuyá</option>
+                    <option value="chirimoya">Chirimoya</option>
+                    <option value="copoazu">Copoazú</option>
+                    <option value="frutos-rojos">Frutos rojos</option>
+                    <option value="limon">Limón</option>
+                  </select>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Modalidad y detalles</legend>
+                <div class="campo">
+                  <label for="modalidad-entrega">¿Cómo deseas recibirlo?</label>
+                  <select id="modalidad-entrega" name="modalidad">
+                    <option value="domicilio">Envío a domicilio (La Guardia)</option>
+                    <option value="local">Recoger / consumir en tienda (Alameda 23 de diciembre)</option>
+                  </select>
+                </div>
+
+                <div class="campo">
+                  <label for="notas-pedido">Toppings o bebidas adicionales</label>
+                  <textarea id="notas-pedido" name="notas" aria-describedby="ayuda-notas"></textarea>
+                  <span id="ayuda-notas" class="campo-ayuda">Ejemplo: 2 toppings de Oreo y chispas, más 1 jugo de fresa.</span>
+                </div>
+              </fieldset>
+
+              <button type="submit" class="boton boton--primario">Preparar resumen</button>
+            </form>
+
+            <p id="formulario-confirmacion" class="nota-informativa">
+              <strong>Nota:</strong> Este sitio web está construido únicamente con HTML5 y CSS3. Para confirmar y enviar tu pedido real, utiliza cualquiera de los tres enlaces directos de WhatsApp de arriba.
+            </p>
+          </div>
+
+          <div>
+            <article class="carta-menu">
+              <div class="carta-menu__encabezado">
+                <h2>Preguntas Frecuentes</h2>
+                <span class="carta-menu__sub">Guía rápida</span>
+              </div>
+
+              <div class="acordeon">
+                <details>
+                  <summary>¿Qué días y horarios atienden?</summary>
+                  <p>Atendemos de jueves a domingos, desde las 17:00 hasta las 10:00 pm (22:00).</p>
+                </details>
+
+                <details>
+                  <summary>¿Dónde está ubicado el local?</summary>
+                  <p>Nos encontramos en el km 9 de la doble vía La Guardia, Alameda 23 de diciembre.</p>
+                </details>
+
+                <details>
+                  <summary>¿Qué sabores de helado puedo elegir?</summary>
+                  <p>Contamos con fresa, Oreo, Snicker, maracuyá, chirimoya, copoazú, frutos rojos y limón.</p>
+                </details>
+
+                <details>
+                  <summary>¿Cómo veo todos los precios antes de pedir?</summary>
+                  <p>Puedes revisar el <a href="menu.html">Menú completo</a>, entrar directo a <a href="fresas.html">Fresas con Crema</a> o visitar <a href="frappes.html">Frappes, Helados y Bebidas</a>.</p>
+                </details>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-sitio">
+    <div class="contenedor">
+      <div class="pie-sitio__rejilla">
+        <section>
+          <h2>Quiero más! By Las Profes</h2>
+          <p>Dulzura en cada bocado. Fresas con crema, helados artesanales, frappes y bebidas preparadas al instante.</p>
+        </section>
+        <section>
+          <h3>Páginas del Sitio</h3>
+          <ul class="pie-sitio__lista">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú Completo</a></li>
+            <li><a href="fresas.html">Fresas con Crema</a></li>
+            <li><a href="frappes.html">Frappes, Helados y Bebidas</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="pedidos.html">Pedidos y Contacto</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Horario y Dirección</h3>
+          <p>Jueves a Domingos<br>17:00 a 10:00 pm</p>
+          <p class="espacio-superior">km 9, doble vía La Guardia, Alameda 23 de diciembre.</p>
+        </section>
+        <section>
+          <h3>Pedidos por WhatsApp</h3>
+          <ul class="pie-sitio__lista">
+            <li><a href="https://wa.me/59168832254">68832254</a></li>
+            <li><a href="https://wa.me/59168901798">68901798</a></li>
+            <li><a href="https://wa.me/59177669682">77669682</a></li>
+          </ul>
+        </section>
+      </div>
+      <div class="pie-sitio__base">
+        <span>&copy; 2026 Quiero más! By Las Profes.</span>
+        <span>Diseño web estático en HTML5 y CSS3.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
